@@ -1,0 +1,141 @@
+###########  macOS Silliness  ###########
+.DS_Store
+
+
+
+###########  Windows Silliness  ###########
+Thumbs.db
+
+
+
+###########  Python Silliness  ###########
+__pycache__*
+.python*
+
+
+
+###########  Environmental Variables and Secrets  ###########
+.env*
+*.envrc*
+*environmental_variables*
+*simplified_credentials*
+*.git-credentials*
+
+
+
+###########  Python Virtual Environments  ###########
+venv/
+.venv
+venv/
+.venv/
+
+
+
+###########  pyCharm Silliness  ###########
+.idea/
+.idea*
+
+
+
+###########  VSCode Silliness  ###########
+.vscode/
+.vscode*
+
+
+
+###########  VSCode Necessariness  ###########
+.cspell*
+
+
+
+###########  Common File Extensions  ###########
+*.bak
+*.csv
+*.j2
+*.js
+*.json
+*.html
+*.log
+*.md
+*.sh
+*.sh.j2
+*.tmp
+*.txt
+*.xls
+*.xlsm
+*.xlsx
+*.xml
+*.yaml
+*.zip
+
+
+
+###########  Common Directories  ###########
+*archive*/
+*cache*/
+*copy_of*/
+*debug*/
+*develop*/
+*hold*/
+example*/
+*ignore*/
+*interpreter*/
+*inventory*/
+*json*/
+*logs*/
+*parking*/
+*response*/
+*stats*/
+*scratch*/
+*test*/
+*temp*/
+*unsorted*/
+*script_results/
+*simplified/
+*simplified*
+
+
+
+###########  File Copies  ###########
+copy_of_*
+
+
+
+###########  Self and Ignore Ignore  ###########
+.gitignore
+.ignore*
+
+
+
+###########  Common Development Filename Patterns  ###########
+*archive*
+*backup*
+*benchmark*
+*check*
+*develop*
+*debug*
+*diag*
+*dmp*
+*extract*
+*fixes*
+*example*
+*iteration*
+*ignore*
+*log*
+*metrics*
+*notes*
+*parking*
+*refactor*
+*research*
+*rewrite*
+*scratch*
+*storage*
+*strings*
+*temp*
+*terminal*
+*test*
+*tracking*
+*transfer*
+*todo*
+
+
